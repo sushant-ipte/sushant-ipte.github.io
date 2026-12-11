@@ -30,4 +30,11 @@ export const projects: Project[] = [
     description: "The TypeScript client SDK for scorm-engine.",
     tags: ["TypeScript", "SDK"],
   },
+  {
+    name: "sushant-ipte.github.io",
+    url: "https://github.com/sushant-ipte/sushant-ipte.github.io",
+    description:
+      "This site. A static Next.js export styled with Tailwind, tested and deployed to GitHub Pages by GitHub Actions.",
+    tags: ["Next.js", "Tailwind"],
+  },
 ];

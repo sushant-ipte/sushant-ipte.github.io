@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, Newsreader } from "next/font/google";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 import { site } from "@/data/profile";
+import { themeIds } from "@/data/themes";
 import "./globals.css";
 
 const serif = Newsreader({
@@ -12,7 +15,7 @@ const serif = Newsreader({
 
 const sans = IBM_Plex_Sans({
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: ["400", "500", "600", "700"],
   variable: "--font-plex-sans",
   display: "swap",
 });
@@ -28,7 +31,7 @@ const title = `${site.name} · ${site.role}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title,
+  title: { default: title, template: `%s · ${site.name}` },
   description: site.description,
   authors: [{ name: site.name, url: site.url }],
   alternates: { canonical: "/" },
@@ -54,10 +57,32 @@ export const viewport: Viewport = {
   ],
 };
 
+// Runs before paint so a saved style never flashes the default one.
+const themeScript = `try{var t=localStorage.getItem("theme");if(${JSON.stringify(themeIds)}.indexOf(t)>-1)document.documentElement.dataset.theme=t}catch(e){}`;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
-      <body className="min-h-dvh bg-paper text-ink antialiased">{children}</body>
+    <html
+      lang="en"
+      className={`${serif.variable} ${sans.variable} ${mono.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="flex min-h-dvh flex-col bg-paper text-ink antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main" tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-5 focus:outline-none sm:px-8">
+          {children}
+        </main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }

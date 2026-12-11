@@ -46,23 +46,58 @@ export const focusAreas: { title: string; body: string }[] = [
   },
 ];
 
-export const selectedWork: { title: string; body: string }[] = [
+export type WorkItem = {
+  title: string;
+  body: string;
+  /** Headline number pulled from the body, shown large on the Work page. */
+  metric: string;
+  metricLabel: string;
+  stack: string[];
+};
+
+export const selectedWork: WorkItem[] = [
   {
     title: "Accessible learning platform",
     body: "A WCAG-compliant simulation platform in React and TypeScript that runs 1,000+ interactive modules.",
+    metric: "1,000+",
+    metricLabel: "interactive modules",
+    stack: ["React", "TypeScript", "WCAG"],
   },
   {
     title: "Banking system migration",
     body: "Took over an undocumented Python, NestJS and Next.js platform and stabilised its core services in 4 weeks.",
+    metric: "4 wks",
+    metricLabel: "to stable core services",
+    stack: ["Python", "NestJS", "Next.js"],
   },
   {
     title: "Monolith to microservices",
     body: "Moved a PHP backend to Node.js services, tripling concurrent users and cutting API response times by 60%.",
+    metric: "60%",
+    metricLabel: "faster API responses",
+    stack: ["PHP", "Node.js", "Microservices"],
   },
   {
     title: "Real-time analytics pipeline",
     body: "Elasticsearch and RabbitMQ pipeline with 3x faster queries and automated monitoring.",
+    metric: "3×",
+    metricLabel: "faster queries",
+    stack: ["Elasticsearch", "RabbitMQ"],
   },
+];
+
+export const stats = [
+  { value: "7+", label: "years building web platforms, APIs and mobile apps" },
+  { value: "1,000+", label: "interactive modules on an accessible platform" },
+  { value: "60%", label: "faster API responses after a microservices move" },
+  { value: "3×", label: "faster queries on a real-time analytics pipeline" },
+];
+
+export const facts = [
+  { term: "Based in", detail: "Mumbai, India (IST)" },
+  { term: "Currently", detail: "Maintaining scormflow" },
+  { term: "Experience", detail: "7+ years" },
+  { term: "Open to", detail: "Full-stack and product engineering" },
 ];
 
 export const tech = [

@@ -3,9 +3,10 @@
 Personal developer portfolio of Sushant Ipte, served at
 <https://sushant-ipte.github.io>.
 
-A single static page built with Next.js (App Router, static export) and
-Tailwind CSS. No CMS, no backend, no analytics, no cookies. Light and dark
-themes follow the visitor's system setting.
+A static multi-page site (Home, Work, Open source, About, Colophon) built with
+Next.js (App Router, static export) and Tailwind CSS. No CMS, no backend, no
+analytics, no cookies. Visitors can pick one of seven visual styles from the
+header, or let System follow their OS light/dark setting.
 
 ## Local development
 
@@ -16,7 +17,7 @@ npm install          # install dependencies
 npm run dev          # dev server at http://localhost:3000
 npm run lint         # ESLint
 npm run typecheck    # TypeScript, no emit
-npm test             # checks data/projects.ts
+npm test             # checks data/projects.ts and colour contrast of every style
 npm run build        # static export into ./out
 ```
 
@@ -40,7 +41,14 @@ entry to the `projects` array:
 `npm test` fails if an entry is missing a name or description, or if its
 `url` is not a `https://github.com/owner/repo` link.
 
-The rest of the page copy lives in `data/profile.ts`.
+The rest of the copy lives in `data/profile.ts`.
+
+## Styles
+
+Each style is one block of CSS custom properties in `app/globals.css`, listed
+in `data/themes.ts`. To add one, add an entry to `themes` and a matching
+`[data-theme="<id>"]` block; `tests/contrast.test.ts` checks its text colours
+meet WCAG AA.
 
 ## Deployment
 
