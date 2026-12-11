@@ -22,12 +22,12 @@ export const projects: Project[] = [
     url: "https://github.com/scormflow/scorm-engine",
     description:
       "Runs SCORM, xAPI and cmi5 content, with a built-in LRS (the store for learner activity), webhooks and AI analytics. Storage and auth are pluggable, the REST API works with any player, and it's typed end to end.",
-    tags: ["TypeScript", "SCORM", "xAPI", "cmi5", "MIT"],
+    tags: ["TypeScript", "SCORM", "xAPI", "cmi5"],
   },
   {
     name: "scorm-engine-client",
     url: "https://github.com/scormflow/scorm-engine-client",
     description: "The TypeScript client SDK for scorm-engine.",
-    tags: ["TypeScript", "SDK", "MIT"],
+    tags: ["TypeScript", "SDK"],
   },
 ];
