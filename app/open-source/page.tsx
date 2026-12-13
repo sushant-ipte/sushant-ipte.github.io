@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Open source",
-  description: "scormflow and other open-source projects maintained by Sushant Ipte.",
+  description: "scormflow, plus open-source tools for Indian payments, GST and coding-agent automation, by Sushant Ipte.",
   alternates: { canonical: "/open-source" },
 };
 
@@ -20,7 +20,8 @@ export default function OpenSourcePage() {
           <a href={org.url} className="link text-ink">
             {org.name}
           </a>
-          , {org.blurb}.
+          , {org.blurb}. Alongside it: small tools for Indian payments and tax, and for running
+          coding agents safely on my own machine.
         </p>
       </PageIntro>
 

@@ -42,7 +42,7 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Testing",
-    body: "Vitest and React Testing Library for units and components, Playwright for end-to-end, touch and iPad WebKit runs, visual snapshots",
+    body: "Vitest and React Testing Library for units and components, Playwright for end-to-end, touch and iPad WebKit runs, Jest",
   },
   {
     title: "Auth and observability",
@@ -50,7 +50,7 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Infra",
-    body: "Docker, Kubernetes, AWS, CI/CD with GitHub Actions",
+    body: "Docker, Kubernetes, AWS, Linux, CI/CD with GitHub Actions",
   },
   {
     title: "Automation",
@@ -70,14 +70,14 @@ export type WorkItem = {
 export const selectedWork: WorkItem[] = [
   {
     title: "Accessible learning platform",
-    body: "A WCAG-compliant simulation platform in React and TypeScript that runs 1,000+ interactive modules.",
+    body: "A WCAG 2.0-compliant simulation platform in React and TypeScript that runs 1,000+ interactive modules and lifted client retention by 25%.",
     metric: "1,000+",
     metricLabel: "interactive modules",
     stack: ["React", "TypeScript", "WCAG"],
   },
   {
     title: "Banking system migration",
-    body: "Took over an undocumented Python, NestJS and Next.js platform and stabilised its core services in 4 weeks.",
+    body: "Took over an undocumented Python, NestJS and Next.js platform and stabilised its core services in 4 weeks, with 70% fewer post-handover defects.",
     metric: "4 wks",
     metricLabel: "to stable core services",
     stack: ["Python", "NestJS", "Next.js"],
@@ -91,7 +91,7 @@ export const selectedWork: WorkItem[] = [
   },
   {
     title: "Real-time analytics pipeline",
-    body: "Elasticsearch and RabbitMQ pipeline with 3x faster queries and automated monitoring.",
+    body: "Elasticsearch and RabbitMQ pipeline with 3x faster queries, 65% less downtime and automated monitoring.",
     metric: "3×",
     metricLabel: "faster queries",
     stack: ["Elasticsearch", "RabbitMQ"],
