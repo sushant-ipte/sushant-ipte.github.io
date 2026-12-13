@@ -91,10 +91,10 @@ export const selectedWork: WorkItem[] = [
   },
   {
     title: "Real-time analytics pipeline",
-    body: "Elasticsearch and RabbitMQ pipeline with 3x faster queries, 65% less downtime and automated monitoring.",
+    body: "A high-throughput data ingestion platform on Redis, RabbitMQ and Elasticsearch with 3x faster queries and 65% less downtime.",
     metric: "3×",
     metricLabel: "faster queries",
-    stack: ["Elasticsearch", "RabbitMQ"],
+    stack: ["Redis", "RabbitMQ", "Elasticsearch"],
   },
 ];
 
