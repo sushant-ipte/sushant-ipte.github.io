@@ -34,7 +34,19 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Mobile",
-    body: "React Native apps and Unity games, shipped to Google Play",
+    body: "React Native apps, shipped to Google Play",
+  },
+  {
+    title: "Accessibility",
+    body: "WCAG 2.2 AA by contract: keyboard and screen-reader support, focus management, axe scans and scripted VoiceOver checks",
+  },
+  {
+    title: "Testing",
+    body: "Vitest and React Testing Library for units and components, Playwright for end-to-end, touch and iPad WebKit runs, visual snapshots",
+  },
+  {
+    title: "Auth and observability",
+    body: "SAML single sign-on, JWT sessions, Datadog RUM and APM, version-stamped releases",
   },
   {
     title: "Infra",
@@ -42,7 +54,7 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Automation",
-    body: "AI-assisted dev workflows and self-hosted tooling that runs routine work on a schedule",
+    body: "Claude Code agents and skills for team workflows, plus self-hosted tooling that runs routine work on a schedule",
   },
 ];
 
@@ -95,7 +107,7 @@ export const stats = [
 
 export const facts = [
   { term: "Based in", detail: "Mumbai, India (IST)" },
-  { term: "Currently", detail: "Maintaining scormflow" },
+  { term: "Currently", detail: "Leading a classroom math whiteboard; maintaining scormflow" },
   { term: "Experience", detail: "7+ years" },
   { term: "Open to", detail: "Full-stack and product engineering" },
 ];
@@ -113,7 +125,9 @@ export const tech = [
   "Elasticsearch",
   "Docker",
   "AWS",
-  "Unity",
+  "Playwright",
+  "Vitest",
+  "WCAG 2.2",
 ];
 
 export const contact = {
