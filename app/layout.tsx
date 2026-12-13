@@ -3,6 +3,7 @@ import { IBM_Plex_Mono, IBM_Plex_Sans, Newsreader } from "next/font/google";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { site } from "@/data/profile";
+import { shareImage } from "@/data/seo";
 import { themeIds } from "@/data/themes";
 import "./globals.css";
 
@@ -42,11 +43,13 @@ export const metadata: Metadata = {
     title,
     description: site.description,
     locale: "en_GB",
+    images: [shareImage],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description: site.description,
+    images: [shareImage],
   },
 };
 

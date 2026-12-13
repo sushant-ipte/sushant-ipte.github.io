@@ -1,12 +1,12 @@
-import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { selectedWork } from "@/data/profile";
+import { pageMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Work",
   description: "Selected client and product work by Sushant Ipte: platforms, migrations and data pipelines.",
-  alternates: { canonical: "/work" },
-};
+  path: "/work",
+});
 
 export default function WorkPage() {
   return (

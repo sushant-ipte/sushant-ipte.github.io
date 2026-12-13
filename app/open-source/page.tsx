@@ -1,14 +1,14 @@
-import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { ProjectCard } from "@/components/ProjectCard";
 import { org } from "@/data/profile";
 import { projects } from "@/data/projects";
+import { pageMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Open source",
   description: "scormflow, plus open-source tools for Indian payments, GST and coding-agent automation, by Sushant Ipte.",
-  alternates: { canonical: "/open-source" },
-};
+  path: "/open-source",
+});
 
 export default function OpenSourcePage() {
   const [featured, ...rest] = projects;

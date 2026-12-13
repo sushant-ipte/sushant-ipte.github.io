@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { Section } from "@/components/Section";
 import { facts, focusAreas, intro, tech } from "@/data/profile";
+import { pageMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "About",
   description: "About Sushant Ipte, a full-stack engineer from Mumbai: what he works on and the tools he uses.",
-  alternates: { canonical: "/about" },
-};
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

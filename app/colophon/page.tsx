@@ -1,13 +1,13 @@
-import type { Metadata } from "next";
 import { PageIntro } from "@/components/PageIntro";
 import { Section } from "@/components/Section";
 import { themes } from "@/data/themes";
+import { pageMetadata } from "@/data/seo";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
   title: "Colophon",
   description: "How this site is built: a static Next.js export with one design-token layer behind eight visual styles.",
-  alternates: { canonical: "/colophon" },
-};
+  path: "/colophon",
+});
 
 const decisions = [
   {
