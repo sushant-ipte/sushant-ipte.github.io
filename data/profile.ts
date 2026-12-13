@@ -34,7 +34,7 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Mobile",
-    body: "React Native apps, shipped to Google Play",
+    body: "React Native apps, including Play Store release builds and publishing",
   },
   {
     title: "Accessibility",
@@ -54,7 +54,7 @@ export const focusAreas: { title: string; body: string }[] = [
   },
   {
     title: "Automation",
-    body: "Claude Code agents and skills for team workflows, plus self-hosted tooling that runs routine work on a schedule",
+    body: "Claude Code agents and skills for team workflows, plus scheduled pipelines that build, release and publish without manual steps",
   },
 ];
 
