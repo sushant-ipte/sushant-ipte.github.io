@@ -9,7 +9,7 @@ export const site = {
 };
 
 export const intro = [
-  "Full-stack engineer from Mumbai with 7+ years of building web platforms, APIs and mobile apps, from the first schema to production on AWS.",
+  "Full-stack engineer from Mumbai with 9+ years of building web platforms, APIs and mobile apps, from the first schema to production on AWS.",
   "I like the unglamorous parts that make software last: clean architecture, honest tests, and systems that are easy to hand over.",
 ];
 
@@ -99,7 +99,7 @@ export const selectedWork: WorkItem[] = [
 ];
 
 export const stats = [
-  { value: "7+", label: "years building web platforms, APIs and mobile apps" },
+  { value: "9+", label: "years building web platforms, APIs and mobile apps" },
   { value: "1,000+", label: "interactive modules on an accessible platform" },
   { value: "60%", label: "faster API responses after a microservices move" },
   { value: "3×", label: "faster queries on a real-time analytics pipeline" },
@@ -108,7 +108,7 @@ export const stats = [
 export const facts = [
   { term: "Based in", detail: "Mumbai, India (IST)" },
   { term: "Currently", detail: "Leading a classroom math whiteboard; maintaining scormflow" },
-  { term: "Experience", detail: "7+ years" },
+  { term: "Experience", detail: "9+ years" },
   { term: "Open to", detail: "Full-stack and product engineering" },
 ];
 

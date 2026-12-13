@@ -13,7 +13,7 @@ export default function WorkPage() {
     <>
       <PageIntro eyebrow="Work" title={<>Selected work</>}>
         <p>
-          A few projects from the last seven years. Client names stay private; the results are what I can share.
+          A few projects from the last nine years. Client names stay private; the results are what I can share.
         </p>
       </PageIntro>
 
